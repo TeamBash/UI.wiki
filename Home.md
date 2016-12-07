@@ -11,7 +11,7 @@
 
 ***
 
-***Testing:*** Inorder to test our application, please use this [link](ec2-52-25-123-69.us-west-2.compute.amazonaws.com:9001/home) to display the initial login screen of our application. 
+***Testing:*** Inorder to test our application, please use this [link](http://ec2-52-25-123-69.us-west-2.compute.amazonaws.com:9001/home/) to display the initial login screen of our application. 
 
 ***Implementation Details:*** We have integrated the Zookeeper with our existing APIGateway service. As soon as the any micro-service is deployed, it registers itself with the zookeeper server first and then the actual micro-service starts executing. We have set up the zookeeper servers in each of those three EC2-instances to which we have scaled up our services to. These zoo servers are set up to keep track of the micro-services across EC2 instances, as in the being multi server zookeeper, the Zookeeper servers on each EC2-instance will be talking to the other Zookeeper servers on other EC2-instances at all times. So any change to one server, will be reflected in all the other servers as well.
 
