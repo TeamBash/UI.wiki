@@ -2,7 +2,7 @@
 
 ***
 
-**Intro:**In this structure, we have created an organization for our application and each micro-service is maintained as an repo within the organization.
+**Intro:** In this structure, we have created an organization for our application and each micro-service is maintained as an repo within the organization.
 
 1. All the code for all the micro-services has been merged onto to the master branch. There fore to deploy the services, we have to build master.
 2. The UI, API Gateway and Registry services will be deployed to the TeamBash-test EC2 instance on the US-west-2 region of the AWS.
